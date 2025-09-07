@@ -1,0 +1,12 @@
+<link rel="stylesheet" href="${pageContext.request.contextPath}/assets/style.css"/>
+<div class="container">
+    <div class="header">
+        <div class="brand">Jakarta EE – Lab (Bài 1–4)</div>
+        <nav class="nav">
+            <a href="${pageContext.request.contextPath}/" class="${pageContext.request.requestURI endsWith '/' ? 'active' : ''}">Bài 1</a>
+            <a href="${pageContext.request.contextPath}/account/register" class="${pageContext.request.requestURI contains '/account' ? 'active' : ''}">Bài 2</a>
+            <a href="${pageContext.request.contextPath}/i18n.jsp" class="${pageContext.request.requestURI endsWith '/i18n.jsp' ? 'active' : ''}">Bài 3</a>
+            <a href="${pageContext.request.contextPath}/products" class="${pageContext.request.requestURI contains '/products' || pageContext.request.requestURI contains '/cart' ? 'active' : ''}">Bài 4</a>
+        </nav>
+    </div>
+</div>
